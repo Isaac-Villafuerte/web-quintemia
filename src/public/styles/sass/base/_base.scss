@@ -1,0 +1,38 @@
+// | This file is an own normalize settings
+
+/* Base normalize configuration */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+  
+body {
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+p,h1,h2,h3,h4,h5,h6{
+  margin: 0;
+}
+
+
+/* Base variables and functions */
+
+:root{
+  --js-width-scroll-bar: 17px;
+}
+
+$width-less-scroll-bar: calc(100vw - var(--js-width-scroll-bar));
+
+// .width-100vw {
+body {
+  width: $width-less-scroll-bar;
+  min-width: 250px;
+  min-height: 100dvh;
+}

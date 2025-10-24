@@ -1,0 +1,17 @@
+
+$basicColors: (
+  blue: dodgerblue,
+  red: red,
+  orange: orangered,
+  yellow: gold,
+  green: limegreen,
+);
+
+$statusColorLightValue: 30;
+$statusColors: (
+  blue: lighten(dodgerblue, $statusColorLightValue),
+  red: lighten(red, $statusColorLightValue),
+  orange: lighten(orangered, $statusColorLightValue),
+  yellow: lighten(gold, $statusColorLightValue),
+  green: lighten(limegreen, $statusColorLightValue),
+);

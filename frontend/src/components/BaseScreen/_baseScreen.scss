@@ -1,0 +1,52 @@
+// | This file is an own normalize settings
+
+/* Base normalize configuration */
+*, *::before, *::after {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+body {
+  min-height: 100dvh;
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+
+  &:visited{
+    color: inherit;
+  }
+}
+
+img {
+  max-width: 100%;
+}
+
+p,h1,h2,h3,h4,h5,h6{
+  margin: 0;
+}
+
+p{
+  text-wrap: pretty;
+}
+
+h1,h2,h3,h4,h5,h6{
+  text-wrap: balance;
+}
+
+
+/* Base variables and functions */
+
+:root{
+  --js-width-scroll-bar: 17px;
+  --dinamicHeight: 100vh;
+}
+
+$width-less-scroll-bar: calc(100vw - var(--js-width-scroll-bar));
+
+body {
+  width: $width-less-scroll-bar;
+  min-width: 250px;
+}

@@ -1,0 +1,241 @@
+// * ************* Screen BreakPoints
+
+$max-landscape: 920px;
+// | If max-landscape is overwrite, modify the images on index.html, modify media attribute
+
+$xxs: 0px;
+$xs: 250px;
+$sm: 320px;
+$md: 640px;
+$lg: 1024px;
+$xl: 1200px;
+$xxl: 1440px;
+
+:root {
+  --js-bp-xxs: #{$xxs};
+  --js-bp-xs: #{$xs};
+  --js-bp-sm: #{$sm};
+  --js-bp-md:#{$md};
+  --js-bp-lg: #{$lg};
+  --js-bp-xl: #{$xl};
+  --js-bp-xxl: #{$xxl};
+  --js-bp-max-landscape: #{$max-landscape};
+}
+
+$screen-breakpoints: (
+  xxs: $xxs,
+  xs: $xs,
+  sm: $sm,
+  md: $md,
+  lg: $lg,
+  xl: $xl,
+  xxl: $xxl,
+  xxsmall: $xxs,
+  xsmall: $xs,
+  small: $sm,
+  medium: $md,
+  large: $lg,
+  xlarge: $xl,
+  xxlarge: $xxl,
+);
+
+// * ************* Layout
+@mixin width100LessScroll {
+  
+}
+
+// -----------------------  Media Querys
+
+// Names of mixins
+// mq         -> Media Query
+// w  | h     -> width  |   height
+// up | dowmn -> min-   |   max-
+// land       -> landscape
+
+@mixin mq-w-up($bp) {
+  @if map-has-key($screen-breakpoints, $bp) {
+    @media screen and (min-width: map-get($screen-breakpoints,$bp)) {
+      @content;
+    }
+  } @else if type-of($bp) == number {
+    @if unitless($bp) {
+      $bp: $bp + px;
+    }
+    @media screen and (min-width: $bp) {
+      @content;
+    }
+  }
+}
+
+@mixin mq-w-down($bp) {
+  @if map-has-key($screen-breakpoints, $bp) {
+    @media screen and (max-width: map-get($screen-breakpoints,$bp)) {
+      @content;
+    }
+  } @else if type-of($bp) == number {
+    @if unitless($bp) {
+      $bp: $bp + px;
+    }
+    @media screen and (max-width: $bp) {
+      @content;
+    }
+  }
+}
+
+@mixin mq-h-up($bp) {
+  @if map-has-key($screen-breakpoints, $bp) {
+    @media screen and (min-height: map-get($screen-breakpoints,$bp)) {
+      @content;
+    }
+  } @else if type-of($bp) == number {
+    @if unitless($bp) {
+      $bp: $bp + px;
+    }
+    @media screen and (min-height: $bp) {
+      @content;
+    }
+  }
+}
+
+@mixin mq-h-down($bp) {
+  @if map-has-key($screen-breakpoints, $bp) {
+    @media screen and (max-height: map-get($screen-breakpoints,$bp)) {
+      @content;
+    }
+  } @else if type-of($bp) == number {
+    @if unitless($bp) {
+      $bp: $bp + px;
+    }
+    @media screen and (max-height: $bp) {
+      @content;
+    }
+  }
+}
+
+@mixin mq-land {
+  @media screen and (orientation: landscape) {
+    @content;
+  }
+}
+
+@mixin mq-w-up-land($bp) {
+  @if map-has-key($screen-breakpoints, $bp) {
+    @media screen and (min-width: map-get($screen-breakpoints,$bp)) and (orientation: landscape) {
+      @content;
+    }
+  } @else if type-of($bp) == number {
+    @if unitless($bp) {
+      $bp: $bp + px;
+    }
+    @media screen and (min-width: $bp) and (orientation: landscape) {
+      @content;
+    }
+  }
+}
+
+@mixin mq-w-down-land($bp) {
+  @if map-has-key($screen-breakpoints, $bp) {
+    @media screen and (max-width: map-get($screen-breakpoints,$bp)) and (orientation: landscape) {
+      @content;
+    }
+  } @else if type-of($bp) == number {
+    @if unitless($bp) {
+      $bp: $bp + px;
+    }
+    @media screen and (max-width: $bp) and (orientation: landscape) {
+      @content;
+    }
+  }
+}
+
+@mixin mq-h-up-land($bp) {
+  @if map-has-key($screen-breakpoints, $bp) {
+    @media screen and (min-height: map-get($screen-breakpoints,$bp)) and (orientation: landscape) {
+      @content;
+    }
+  } @else if type-of($bp) == number {
+    @if unitless($bp) {
+      $bp: $bp + px;
+    }
+    @media screen and (min-height: $bp) and (orientation: landscape) {
+      @content;
+    }
+  }
+}
+
+@mixin mq-h-down-land($bp) {
+  @if map-has-key($screen-breakpoints, $bp) {
+    @media screen and (max-height: map-get($screen-breakpoints,$bp)) and (orientation: landscape) {
+      @content;
+    }
+  } @else if type-of($bp) == number {
+    @if unitless($bp) {
+      $bp: $bp + px;
+    }
+    @media screen and (max-height: $bp) and (orientation: landscape) {
+      @content;
+    }
+  }
+}
+
+@mixin mq-w-up-port($bp) {
+  @if map-has-key($screen-breakpoints, $bp) {
+    @media screen and (min-width: map-get($screen-breakpoints,$bp)) and (orientation: portrait) {
+      @content;
+    }
+  } @else if type-of($bp) == number {
+    @if unitless($bp) {
+      $bp: $bp + px;
+    }
+    @media screen and (min-width: $bp) and (orientation: portrait) {
+      @content;
+    }
+  }
+}
+
+@mixin mq-w-down-port($bp) {
+  @if map-has-key($screen-breakpoints, $bp) {
+    @media screen and (max-width: map-get($screen-breakpoints,$bp)) and (orientation: portrait) {
+      @content;
+    }
+  } @else if type-of($bp) == number {
+    @if unitless($bp) {
+      $bp: $bp + px;
+    }
+    @media screen and (max-width: $bp) and (orientation: portrait) {
+      @content;
+    }
+  }
+}
+
+@mixin mq-h-up-port($bp) {
+  @if map-has-key($screen-breakpoints, $bp) {
+    @media screen and (min-height: map-get($screen-breakpoints,$bp)) and (orientation: portrait) {
+      @content;
+    }
+  } @else if type-of($bp) == number {
+    @if unitless($bp) {
+      $bp: $bp + px;
+    }
+    @media screen and (min-height: $bp) and (orientation: portrait) {
+      @content;
+    }
+  }
+}
+
+@mixin mq-h-down-port($bp) {
+  @if map-has-key($screen-breakpoints, $bp) {
+    @media screen and (max-height: map-get($screen-breakpoints,$bp)) and (orientation: portrait) {
+      @content;
+    }
+  } @else if type-of($bp) == number {
+    @if unitless($bp) {
+      $bp: $bp + px;
+    }
+    @media screen and (max-height: $bp) and (orientation: portrait) {
+      @content;
+    }
+  }
+}
+
+// -----------------------  End Media Querys
