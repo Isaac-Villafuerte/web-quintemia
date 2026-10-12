@@ -10,6 +10,10 @@
 > el registro de qué versión del playbook sigue este proyecto.
 
 
+## Desde xido-playbook v1.0.22 (2026-10-11)
+
+- [ ] [SEGURIDAD] Si el repo tiene scripts/deploy-lib.sh: copia el de la versión publicada del playbook (los respaldos etiquetados o de una base más grande ya no se borran en el servidor ni en la Mac). Antes de copiarlo, scripts/huellas.sh estado debe marcar aprobada la huella del deploy; mientras no, copia el de v1.0.21 (protege la Mac, misma huella) — sk-deployment, Respaldos — un deploy deja intacto un dump *_pre-mudanza.sql.gz
+
 ## Desde xido-playbook v1.0.20 (2026-10-11)
 
 - [ ] Llaves de proveedores externos (OpenAI, Resend, pagos, mapas…) opcionales en t3-env (.optional()): sin llave la app arranca, esa función se muestra «no disponible» (503 funcion_no_disponible) y lo demás sigue; quitar rellenos falsos. Aplicar en la próxima sesión de trabajo — sk-code-style/references/env-vars.md («Llaves de proveedores») — arrancar sin la llave y ver la función deshabilitada y el resto funcionando
