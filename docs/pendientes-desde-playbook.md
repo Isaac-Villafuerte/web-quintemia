@@ -13,6 +13,7 @@
 ## Desde xido-playbook v1.0.22 (2026-10-11)
 
 - [ ] [SEGURIDAD] Si el repo tiene scripts/deploy-lib.sh: copia el de la versión publicada del playbook (los respaldos etiquetados o de una base más grande ya no se borran en el servidor ni en la Mac). Antes de copiarlo, scripts/huellas.sh estado debe marcar aprobada la huella del deploy; mientras no, copia el de v1.0.21 (protege la Mac, misma huella) — sk-deployment, Respaldos — un deploy deja intacto un dump *_pre-mudanza.sql.gz
+- [ ] Todo commit sube a GitHub en el mismo turno (hook exigir-git-push.py del plugin); sube ahora lo que esté pendiente en tus ramas y, si este repo no tiene remoto, avísale al humano para crear su repo en GitHub — sk-git — git status sin «ahead»
 
 ## Desde xido-playbook v1.0.20 (2026-10-11)
 
