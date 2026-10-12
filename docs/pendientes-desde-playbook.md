@@ -10,6 +10,10 @@
 > el registro de qué versión del playbook sigue este proyecto.
 
 
+## Desde xido-playbook v1.0.24 (2026-10-12)
+
+- [ ] Playwright con una sola versión en la máquina: si el proyecto usa @playwright/test o playwright, pásalo a 1.63.0 con pnpm add -D @playwright/test@1.63.0 (cada versión pide su propio Chromium; nunca instalar otro navegador). Si tiene scripts/deploy-lib.sh, copia el de la versión publicada (el smoke usa el Chromium ya instalado) — sk-testing, Playwright — el smoke de deploy abre la página sin pedir descarga
+
 ## Desde xido-playbook v1.0.22 (2026-10-11)
 
 - [ ] [SEGURIDAD] Si el repo tiene scripts/deploy-lib.sh: copia el de la versión publicada del playbook (los respaldos etiquetados o de una base más grande ya no se borran en el servidor ni en la Mac). Antes de copiarlo, scripts/huellas.sh estado debe marcar aprobada la huella del deploy; mientras no, copia el de v1.0.21 (protege la Mac, misma huella) — sk-deployment, Respaldos — un deploy deja intacto un dump *_pre-mudanza.sql.gz
