@@ -10,6 +10,10 @@
 > el registro de qué versión del playbook sigue este proyecto.
 
 
+## Desde xido-playbook v1.2.0 (2026-10-22)
+
+- [ ] Xido UI y marca con sk-ui (reemplaza a sk-design-system): en proyectos con frente visual, las piezas nuevas salen de Xido UI con `pnpm ui` (`"ui": "xido-ui"` en package.json y `xido-ui.json` con `"version": "v1.1.0"`, solo versiones publicadas) y la marca de `brand.yaml` con `pnpm ui brand`; migrar UI existente es una feature aparte, no este pendiente; al adoptar Xido UI, copia el bloque CONTROLES_NATIVOS de la plantilla de ESLint de sk-bootstrap — sk-ui — verifica: `pnpm ui status` imprime «Xido UI v1.1.0»
+
 ## Desde xido-playbook v1.0.24 (2026-10-12)
 
 - [ ] Playwright con una sola versión en la máquina: si el proyecto usa @playwright/test o playwright, pásalo a 1.63.0 con pnpm add -D @playwright/test@1.63.0 (cada versión pide su propio Chromium; nunca instalar otro navegador). Si tiene scripts/deploy-lib.sh, copia el de la versión publicada (el smoke usa el Chromium ya instalado) — sk-testing, Playwright — el smoke de deploy abre la página sin pedir descarga
