@@ -13,6 +13,7 @@
 ## Desde xido-playbook v1.2.1 (2026-10-23)
 
 - [ ] Scripts de deploy de 1.2.1: copia `deploy-lib.sh` y `ensayo-migracion.sh` de sk-deployment (assets); el ensayo ya funciona con root local sin contraseña (sin XIDO_ENSAYO_SKIP) y la compuerta de arranque muestra el log real; la API escucha en `PORT ?? API_PORT` (sk-architecture, Puertos) — scripts/ y el main.ts del API — verifica: `./scripts/ensayo-migracion.sh` termina con su registro .ok y `grep -n 'PORT' apps/api/src/main.ts` lee PORT primero
+- [ ] Test de paridad del schema de Better Auth: copia `assets/schema-de-auth.test.ts` de sk-security y adáptalo a tu fábrica de opciones (todos los plugins); al subir better-auth revisa columnas nuevas de plugins — proyectos con Better Auth — verifica: el test corre en `pnpm test` y pasa
 
 ## Desde xido-playbook v1.2.0 (2026-10-22)
 
