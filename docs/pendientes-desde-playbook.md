@@ -10,6 +10,10 @@
 > el registro de qué versión del playbook sigue este proyecto.
 
 
+## Desde xido-playbook v1.2.1 (2026-10-23)
+
+- [ ] Scripts de deploy de 1.2.1: copia `deploy-lib.sh` y `ensayo-migracion.sh` de sk-deployment (assets); el ensayo ya funciona con root local sin contraseña (sin XIDO_ENSAYO_SKIP) y la compuerta de arranque muestra el log real; la API escucha en `PORT ?? API_PORT` (sk-architecture, Puertos) — scripts/ y el main.ts del API — verifica: `./scripts/ensayo-migracion.sh` termina con su registro .ok y `grep -n 'PORT' apps/api/src/main.ts` lee PORT primero
+
 ## Desde xido-playbook v1.2.0 (2026-10-22)
 
 - [ ] Xido UI y marca con sk-ui (reemplaza a sk-design-system): en proyectos con frente visual, las piezas nuevas salen de Xido UI con `pnpm ui` (`"ui": "xido-ui"` en package.json y `xido-ui.json` con `"version": "v1.1.0"`, solo versiones publicadas) y la marca de `brand.yaml` con `pnpm ui brand`; migrar UI existente es una feature aparte, no este pendiente; al adoptar Xido UI, copia el bloque CONTROLES_NATIVOS de la plantilla de ESLint de sk-bootstrap — sk-ui — verifica: `pnpm ui status` imprime «Xido UI v1.1.0»
