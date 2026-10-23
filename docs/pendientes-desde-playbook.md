@@ -15,6 +15,7 @@
 - [ ] Xido UI y marca con sk-ui (reemplaza a sk-design-system): en proyectos con frente visual, las piezas nuevas salen de Xido UI con `pnpm ui` (`"ui": "xido-ui"` en package.json y `xido-ui.json` con `"version": "v1.1.0"`, solo versiones publicadas) y la marca de `brand.yaml` con `pnpm ui brand`; migrar UI existente es una feature aparte, no este pendiente; al adoptar Xido UI, copia el bloque CONTROLES_NATIVOS de la plantilla de ESLint de sk-bootstrap — sk-ui — verifica: `pnpm ui status` imprime «Xido UI v1.1.0»
 - [ ] El deploy coteja `/version.json` del front con la versión del health: copia `scripts/deploy-lib.sh` de sk-deployment (assets) de 1.2.0 y, en apps con PWA, `pnpm ui add lib-version-json` (versionJson() en vite.config y `workbox.globIgnores: ['version.json']`) — scripts/ y vite.config — verifica: `scripts/deploy-staging.sh --dry-run` muestra la línea «curl …/version.json»
 - [ ] Contraseña mínima de 8 en toda cuenta, sin reglas de composición y con medidor que informa (sk-security, Passwords; sustituye el 12 sin 2FA) — schemas de auth y formularios de contraseña — verifica: el schema Zod de contraseña pide min 8 y no exige mayúscula ni número
+- [ ] `.nvmrc` = 22, la major de Node del VPS (sk-code-style, Stack canónico; la plantilla decía 20) — raíz del repo — verifica: `cat .nvmrc` dice 22
 
 ## Desde xido-playbook v1.0.24 (2026-10-12)
 
