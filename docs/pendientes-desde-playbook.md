@@ -13,6 +13,7 @@
 ## Desde xido-playbook v1.7.0 (2026-11-11)
 
 - [ ] Xido UI v1 estable (v1.22.1): «usa componentes / sigue los criterios de Xido UI» = cargar sk-ui aunque el proyecto no haya migrado y leer la ficha ~/Documents/XidoTec/Proyectos/xido-ui/docs/criterio-xido-ui.md; la retro para Xido UI va con /xido:feedback-ui (ya no docs/hallazgos-xido-ui.md) — sk-ui — /xido:feedback-ui aparece tras recargar el plugin
+- [ ] CLAUDE.md del proyecto con solo lo indispensable: reglas especiales del proyecto y referencias a dónde vive lo demás; el estado no va ahí (va en relevo, tasks o la oficina). Si pasa de 300 líneas, recórtalo moviendo el detalle a docs/ — sk-bootstrap (CLAUDE.md del proyecto) — wc -l CLAUDE.md da 300 o menos y el aviso al arrancar desaparece
 
 ## Desde xido-playbook v1.2.1 (2026-10-23)
 
