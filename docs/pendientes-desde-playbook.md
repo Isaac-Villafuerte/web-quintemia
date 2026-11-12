@@ -10,6 +10,10 @@
 > el registro de qué versión del playbook sigue este proyecto.
 
 
+## Desde xido-playbook v1.7.0 (2026-11-11)
+
+- [ ] Xido UI v1 estable (v1.22.1): «usa componentes / sigue los criterios de Xido UI» = cargar sk-ui aunque el proyecto no haya migrado y leer la ficha ~/Documents/XidoTec/Proyectos/xido-ui/docs/criterio-xido-ui.md; la retro para Xido UI va con /xido:feedback-ui (ya no docs/hallazgos-xido-ui.md) — sk-ui — /xido:feedback-ui aparece tras recargar el plugin
+
 ## Desde xido-playbook v1.2.1 (2026-10-23)
 
 - [ ] Scripts de deploy de 1.2.1: copia `deploy-lib.sh` y `ensayo-migracion.sh` de sk-deployment (assets); el ensayo ya funciona con root local sin contraseña (sin XIDO_ENSAYO_SKIP) y la compuerta de arranque muestra el log real; la API escucha en `PORT ?? API_PORT` (sk-architecture, Puertos) — scripts/ y el main.ts del API — verifica: `./scripts/ensayo-migracion.sh` termina con su registro .ok y `grep -n 'PORT' apps/api/src/main.ts` lee PORT primero
