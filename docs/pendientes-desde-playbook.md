@@ -14,6 +14,7 @@
 
 - [ ] Xido UI v1 estable (v1.22.1): «usa componentes / sigue los criterios de Xido UI» = cargar sk-ui aunque el proyecto no haya migrado y leer la ficha ~/Documents/XidoTec/Proyectos/xido-ui/docs/criterio-xido-ui.md; la retro para Xido UI va con /xido:feedback-ui (ya no docs/hallazgos-xido-ui.md) — sk-ui — /xido:feedback-ui aparece tras recargar el plugin
 - [ ] CLAUDE.md del proyecto con solo lo indispensable: reglas especiales del proyecto y referencias a dónde vive lo demás; el estado no va ahí (va en relevo, tasks o la oficina). Si pasa de 300 líneas, recórtalo moviendo el detalle a docs/ — sk-bootstrap (CLAUDE.md del proyecto) — wc -l CLAUDE.md da 300 o menos y el aviso al arrancar desaparece
+- [ ] Si el proyecto tiene scripts/deploy-lib.sh: copia el de la v1.7.0 (migra con los .sql en subcarpeta de drizzle/, smoke del front que entiende React Router 7 SPA, rollback del primer deploy que termina) y quita los rodeos locales que ya no hacen falta (Salam: STAGING_SPA_URLS=""; PrecadeteMX: excluir tema-inicial.js) — sk-deployment (assets/scripts/deploy-lib.sh) — diff contra el asset del plugin vacío y deploy-staging.sh --dry-run verde
 
 ## Desde xido-playbook v1.2.1 (2026-10-23)
 
