@@ -10,6 +10,10 @@
 > el registro de qué versión del playbook sigue este proyecto.
 
 
+## Desde xido-playbook v1.8.0+main (2026-11-18)
+
+- [ ] [SEGURIDAD] err-seguro deja en el log los datos de la fila (p. ej. el correo de un ER_DUP_ENTRY): DrizzleQueryError los copia SIN comillas en la línea params: de message y stack, también en cada caused by — si la API usa pino, copia skills/sk-error-handling/assets/err-seguro.ts y err-seguro.test.ts del playbook a apps/api/src/shared/ (serializer err: errSeguro, sobre errWithCause; sk-error-handling, Logging) — err-seguro.test.ts en verde: ningún correo de prueba en la salida y err.cause.code = ER_DUP_ENTRY
+
 ## Desde xido-playbook v1.7.0 (2026-11-11)
 
 - [ ] Xido UI v1 estable (v1.22.1): «usa componentes / sigue los criterios de Xido UI» = cargar sk-ui aunque el proyecto no haya migrado y leer la ficha ~/Documents/XidoTec/Proyectos/xido-ui/docs/criterio-xido-ui.md; la retro para Xido UI va con /xido:feedback-ui (ya no docs/hallazgos-xido-ui.md) — sk-ui — /xido:feedback-ui aparece tras recargar el plugin
