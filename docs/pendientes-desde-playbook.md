@@ -12,6 +12,7 @@
 
 ## Desde xido-playbook v1.8.0+main (2026-11-18)
 
+- [ ] [SEGURIDAD] err-seguro.ts y su regla de ESLint, segunda ronda — copia skills/sk-error-handling/assets/err-seguro.ts y err-seguro.test.ts sobre apps/api/src/shared/ y la regla ERROR_FUERA_DE_ERR de skills/sk-bootstrap/assets/config/eslint.config.js: lista blanca de propiedades del error (un email o data enumerable ya no sale), corte de la cola params: de Drizzle aunque imite un marco del stack, y valores con apóstrofo de cualquier mensaje de mysql2 — err-seguro.test.ts en verde (13/13) y pnpm lint sin errores nuevos
 - [ ] [SEGURIDAD] err-seguro deja en el log los datos de la fila (p. ej. el correo de un ER_DUP_ENTRY): DrizzleQueryError los copia SIN comillas en la línea params: de message y stack, también en cada caused by — si la API usa pino, copia skills/sk-error-handling/assets/err-seguro.ts y err-seguro.test.ts del playbook a apps/api/src/shared/ (serializer err: errSeguro, sobre errWithCause; sk-error-handling, Logging) — err-seguro.test.ts en verde: ningún correo de prueba en la salida y err.cause.code = ER_DUP_ENTRY
 
 ## Desde xido-playbook v1.7.0 (2026-11-11)
