@@ -10,6 +10,10 @@
 > el registro de qué versión del playbook sigue este proyecto.
 
 
+## Desde xido-playbook v1.9.0 (2026-11-20)
+
+- [ ] Vista previa con contraseña para el staging de un sitio estático (STAGING_VISTA_PREVIA="si"; acceso en ~/.config/xido/<cliente>-staging/vista-previa) y staging desde STAGING_BRANCH; recopia de skills/sk-deployment/assets/scripts/ deploy-lib.sh, deploy-staging.sh y deploy-prod.sh tal cual (huella nueva del portero ya aprobada con v1.9.0) — sk-deployment (Sitio estático, references/deploy-scripts.md) — ./scripts/deploy-staging.sh --dry-run sin abortos
+
 ## Desde xido-playbook v1.8.0+main (2026-11-18)
 
 - [ ] [SEGURIDAD] err-seguro ronda 4: logger.error({ err }, undefined) aún copiaba el mensaje crudo del error (con datos de la fila) a msg, y ESLint no veía console.log(e), { ...err }, e.toString(), inspect(e), (e as Error).message ni las variables fallo/causa/excepcion — recopia skills/sk-error-handling/assets/err-seguro.ts y err-seguro.test.ts, el bloque LLAMADA_DE_LOG…ERROR_DERIVADO de sk-bootstrap/assets/config/eslint.config.js, y agrega email, *.email, telefono, *.telefono a redact.paths del logger (sk-error-handling, logging-pino.md); nunca loggees el correo (usa userId) — pnpm lint sin avisos nuevos (o corrígelos) y err-seguro.test.ts verde
