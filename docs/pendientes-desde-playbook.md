@@ -10,6 +10,10 @@
 > el registro de qué versión del playbook sigue este proyecto.
 
 
+## Desde xido-playbook v1.9.1+main (2026-11-24)
+
+- [ ] [SEGURIDAD] Un mensaje de Error lleva texto fijo e ids, nunca datos del usuario (correo, nombre, montos, message de otro error): errSeguro no los tapa — sk-error-handling y regla MENSAJE_SIN_DATOS del eslint.config.js base (sk-bootstrap/assets/config); copia la constante y agrégala a tus listas no-restricted-syntax de la app (no a pruebas ni scripts/) — corre eslint sobre apps/ y packages/: cero avisos MENSAJE_SIN_DATOS o cada uno corregido (contexto en cause) o con eslint-disable-next-line y su razón
+
 ## Desde xido-playbook v1.9.0+main (2026-11-23)
 
 - [ ] [SEGURIDAD] err-seguro ronda 6, corrección: el err-seguro.ts de la ronda 6 no compila con TypeScript 6 strict (TS2698 en logMethodSeguro) — vuelve a copiar skills/sk-error-handling/assets/err-seguro.ts (cast a Record<string, unknown>); si ya lo corregiste a mano igual, no cambia nada — tsc --noEmit de la API sin errores
