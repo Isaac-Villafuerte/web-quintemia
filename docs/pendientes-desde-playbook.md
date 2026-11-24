@@ -12,6 +12,7 @@
 
 ## Desde xido-playbook v1.9.1+main (2026-11-24)
 
+- [ ] [SEGURIDAD] SQL a mano con las credenciales de una app (y en los briefs que lo pidan): mysql --defaults-file=<cnf de la app> y SELECT CURRENT_USER() antes de correr nada; nunca --defaults-extra-file a mano (como root entra como root, con permisos sobre producción) — sk-server-ops — revisa tus briefs y docs: ningún --defaults-extra-file escrito para correr a mano
 - [ ] [SEGURIDAD] Un mensaje de Error lleva texto fijo e ids, nunca datos del usuario (correo, nombre, montos, message de otro error): errSeguro no los tapa — sk-error-handling y regla MENSAJE_SIN_DATOS del eslint.config.js base (sk-bootstrap/assets/config); copia la constante y agrégala a tus listas no-restricted-syntax de la app (no a pruebas ni scripts/) — corre eslint sobre apps/ y packages/: cero avisos MENSAJE_SIN_DATOS o cada uno corregido (contexto en cause) o con eslint-disable-next-line y su razón
 - [ ] Dependencias preaprobadas: el stack del playbook, la plantilla del starter, lo que declara una pieza publicada de Xido UI y las ya aprobadas (driver.js, sharp, libphonenumber-js, recharts, react-colorful, @dnd-kit/helpers, ai, @ai-sdk/react) las instala la sesión principal con pnpm add SIN preguntar a Isaac; cualquier otra sigue esperando su OK — sk-code-style, Preaprobadas — si tenías una pregunta abierta por una de estas, instálala y sigue
 
