@@ -10,6 +10,10 @@
 > el registro de qué versión del playbook sigue este proyecto.
 
 
+## Desde xido-playbook v1.9.0+main (2026-11-23)
+
+- [ ] [SEGURIDAD] err-seguro ronda 5: un err como array salía vacío, un getter del error que lanza tumbaba al que registra y las comillas «» de un mensaje propio no se tapaban — recopia skills/sk-error-handling/assets/err-seguro.ts y agrega el asset nuevo err-seguro.bordes.test.ts junto a err-seguro.test.ts (sk-error-handling, Logging) — la suite de la API verde con los dos archivos de prueba
+
 ## Desde xido-playbook v1.9.0 (2026-11-20)
 
 - [ ] Vista previa con contraseña para el staging de un sitio estático (STAGING_VISTA_PREVIA="si"; acceso en ~/.config/xido/<cliente>-staging/vista-previa) y staging desde STAGING_BRANCH; recopia de skills/sk-deployment/assets/scripts/ deploy-lib.sh, deploy-staging.sh y deploy-prod.sh tal cual (huella nueva del portero ya aprobada con v1.9.0) — sk-deployment (Sitio estático, references/deploy-scripts.md) — ./scripts/deploy-staging.sh --dry-run sin abortos
