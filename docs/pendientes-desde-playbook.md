@@ -12,6 +12,7 @@
 
 ## Desde xido-playbook v1.9.0+main (2026-11-23)
 
+- [ ] [SEGURIDAD] err-seguro ronda 6, corrección: el err-seguro.ts de la ronda 6 no compila con TypeScript 6 strict (TS2698 en logMethodSeguro) — vuelve a copiar skills/sk-error-handling/assets/err-seguro.ts (cast a Record<string, unknown>); si ya lo corregiste a mano igual, no cambia nada — tsc --noEmit de la API sin errores
 - [ ] [SEGURIDAD] err-seguro ronda 6: logger.error({ err, msg: undefined }) y logger.error({ op }, 'falló %s', e) aún dejaban el mensaje crudo del error (con datos de la fila) en msg — recopia skills/sk-error-handling/assets/err-seguro.ts y err-seguro.bordes.test.ts y scripts/ui.mjs; revisa tus new Error(…«…»…): lo que va entre «» se tapa, así que ahí va solo un dato del usuario y nunca el vocabulario fijo (acción, módulo) — la suite de la API verde con los archivos de prueba de err-seguro
 - [ ] [SEGURIDAD] err-seguro ronda 5: un err como array salía vacío, un getter del error que lanza tumbaba al que registra y las comillas «» de un mensaje propio no se tapaban — recopia skills/sk-error-handling/assets/err-seguro.ts y agrega el asset nuevo err-seguro.bordes.test.ts junto a err-seguro.test.ts (sk-error-handling, Logging) — la suite de la API verde con los dos archivos de prueba
 
