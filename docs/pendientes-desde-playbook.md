@@ -17,6 +17,7 @@
 - [ ] Dependencias preaprobadas: el stack del playbook, la plantilla del starter, lo que declara una pieza publicada de Xido UI y las ya aprobadas (driver.js, sharp, libphonenumber-js, recharts, react-colorful, @dnd-kit/helpers, ai, @ai-sdk/react) las instala la sesión principal con pnpm add SIN preguntar a Isaac; cualquier otra sigue esperando su OK — sk-code-style, Preaprobadas — si tenías una pregunta abierta por una de estas, instálala y sigue
 - [ ] WhatsApp del humano y avisos: todo por cc-whatsapp (leer chats, abrir/cerrar, adjuntos; enviar solo con el sí de Isaac). Además de la push, cc-whatsapp avisar "<texto>" --si en urgencia o caída de producción, seguridad, bloqueo importante y FIN total de un trabajo autónomo; lo manda el orquestador o una sesión sin padre — sk-iterm-cc, Navegador y WhatsApp — y cc-turnos renovar <n> --min N cuando tu turno venció y todo va bien
 - [ ] Nada de selectores de píldoras para elegir o filtrar (decisión de Isaac): Select propio de Xido UI; las chips solo muestran lo ya elegido o etiquetas — sk-ux, selects propios — revisa filtros y campos con grupos de chips seleccionables y cámbialos por Select
+- [ ] deploy-lib.sh: lock_api pisaba la ruta del artefacto y todo deploy con API abortaba al subir (desde v1.9.0) — copia de nuevo skills/sk-deployment/assets/scripts/deploy-lib.sh del playbook (la huella del portero no cambia) — scripts/deploy-staging.sh --dry-run en verde y grep -c salida_lock scripts/deploy-lib.sh = 2
 
 ## Desde xido-playbook v1.9.0+main (2026-11-23)
 
