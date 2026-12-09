@@ -18,6 +18,8 @@ build
 !src/public/
 *.lock
 *.yaml
+# El lockfile se versiona siempre (sk-code-style, Dependencias)
+!pnpm-lock.yaml
 
 # Editor directories and files
 .vscode/*
