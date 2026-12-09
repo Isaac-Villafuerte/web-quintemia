@@ -17,7 +17,7 @@
 - Audit `--prod` antes: raíz 1 crítica / 6 altas / 4 moderadas (proxy-addr, body-parser, path-to-regexp, mysql2,
   qs…); front 0 / 7 / 7 (react-router, @remix-run/router, sass→immutable, source-map-js, picomatch). Después: 0 / 0 / 0
   en los dos.
-- Versiones exactas (sin `^`): express 4.22.3, mysql2 3.26.1, react-router-dom 7.18.7 (el front no lo usa),
+- Versiones exactas (sin `^`): express 4.22.3, mysql2 3.25.0 (corregido después desde 3.26.1, ver abajo), react-router-dom 7.18.7 (el front no lo usa),
   sass 1.108.2, vite 5.4.21, eslint 9.39.5 y el resto de dev dentro de su major.
 - `pnpm-lock.yaml` ya se versiona (el `.gitignore` lo excluía por `*.yaml`).
 - `app.js`: retirada la ruta pública `/logs` (publicaba los logs con stacks) y agregadas cabeceras
@@ -35,3 +35,13 @@
   se hizo de noche.
 - **Zona horaria:** el repo no fija `SET SESSION time_zone` (la conexión MySQL ni se usa hoy).
 - Merge de `chore/seguridad-2026-12-09` a `main` y deploy: no hay scripts de deploy en el repo.
+
+## Corrección posterior (misma noche): mysql2 3.26.1 → 3.25.0
+
+- Motivo: desde mysql2 3.26.0 un usuario `caching_sha2_password` por TCP sin TLS deja de autenticarse cuando MySQL
+  vacía su caché (reinicio de los miércoles 03:00 en el VPS). El brief fija 3.25.0.
+- Lockfile con pnpm 12 (`--lockfile-only --config.minimum-release-age=4320`, en copia sin `packageManager`); pnpm 9.7
+  lo instala con `--frozen-lockfile`. Audit `--prod` 0/0/0. express 4.22.3, proxy-addr 2.0.8, path-to-regexp 0.1.13,
+  body-parser 1.20.9 ya estaban.
+- Pruebas de DB: el repo no tiene suite ni usa la conexión (`src/connection.js` no se carga); verificado que
+  `mysql2/promise` carga.
