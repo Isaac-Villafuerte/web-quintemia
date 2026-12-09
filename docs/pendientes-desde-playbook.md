@@ -10,6 +10,10 @@
 > el registro de qué versión del playbook sigue este proyecto.
 
 
+## Desde xido-playbook v1.10.0 (2026-12-09)
+
+- [ ] App desactualizada en el navegador (aplica a apps con API; un sitio estático solo toma el .htaccess): el front manda X-App-Version en cada petición y el API responde 409 version_desactualizada bajo VERSION_MINIMA_CLIENTE (o en escrituras sin cabecera); un cambio de contrato acepta lo viejo 30 días con marcador compat-retirar y fila en docs/compatibilidad.md; el .htaccess del front da 404 real a /assets inexistentes; service worker solo de vite-plugin-pwa; un error del servidor sin campo visible va al banner del form — sk-architecture (Versión mínima de cliente y compatibilidad temporal; references/version-cliente.md), sk-ux (PWA, Forms), sk-deployment (.htaccess, smoke), sk-server-ops/assets/htaccess-spa, plantilla docs/compatibilidad.md de sk-bootstrap; piezas de código en el starter y en Xido UI ui/pwa — copia el deploy-lib.sh nuevo: el build aborta si falta X-App-Version, version_desactualizada o sw de Workbox, y el smoke de staging debe decir «un asset inexistente responde 404» y «un cliente viejo (X-App-Version 0.0.1) recibe 409 version_desactualizada»
+
 ## Desde xido-playbook v1.9.1+main (2026-11-24)
 
 - [x] [SEGURIDAD] Vulnerabilidad descubierta (pnpm audit, auditor, revisión) = se corrige en el momento en tu proyecto, se deja con /xido:feedback y se avisa por SendMessage a la sesión del playbook (xido-playbook) con paquete, GHSA, ruta y arreglo; el playbook la difunde a quien use el paquete. Un overrides de seguridad se acota al major afectado y lleva comentario con GHSA, fecha y cuándo quitarlo (sk-security, Dependencias) — tu CLAUDE.md no lo contradice; nada que ejecutar
