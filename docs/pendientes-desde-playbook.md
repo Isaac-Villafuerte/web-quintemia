@@ -10,6 +10,10 @@
 > el registro de qué versión del playbook sigue este proyecto.
 
 
+## Desde xido-playbook v1.13.0 (2026-12-15)
+
+- [ ] [SEGURIDAD] fix(eslint): la regla `MENSAJE_SIN_DATOS` de la plantilla de ESLint cierra cuatro huecos por donde un dato del usuario entraba al mensaje de un error — Proyectos: en `eslint.config.js` reemplaza el bloque de `DATO_PERMITIDO` a `MENSAJE_SIN_DATOS` por el de la plantilla (`sk-bootstrap/assets/config/eslint.config.js`) y verifica que `pnpm lint` marca un `super('alta de ' + correo)` de prueba en una clase `*Error` (corrige lo que salga y borra la prueba).
+
 ## Desde xido-playbook v1.10.0 (2026-12-09)
 
 - [ ] App desactualizada en el navegador (aplica a apps con API; un sitio estático solo toma el .htaccess): el front manda X-App-Version en cada petición y el API responde 409 version_desactualizada bajo VERSION_MINIMA_CLIENTE (o en escrituras sin cabecera); un cambio de contrato acepta lo viejo 30 días con marcador compat-retirar y fila en docs/compatibilidad.md; el .htaccess del front da 404 real a /assets inexistentes; service worker solo de vite-plugin-pwa; un error del servidor sin campo visible va al banner del form — sk-architecture (Versión mínima de cliente y compatibilidad temporal; references/version-cliente.md), sk-ux (PWA, Forms), sk-deployment (.htaccess, smoke), sk-server-ops/assets/htaccess-spa, plantilla docs/compatibilidad.md de sk-bootstrap; piezas de código en el starter y en Xido UI ui/pwa — copia el deploy-lib.sh nuevo: el build aborta si falta X-App-Version, version_desactualizada o sw de Workbox, y el smoke de staging debe decir «un asset inexistente responde 404» y «un cliente viejo (X-App-Version 0.0.1) recibe 409 version_desactualizada»
