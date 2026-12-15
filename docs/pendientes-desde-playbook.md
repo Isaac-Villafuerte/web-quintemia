@@ -13,6 +13,7 @@
 ## Desde xido-playbook v1.13.0 (2026-12-15)
 
 - [ ] [SEGURIDAD] fix(eslint): la regla `MENSAJE_SIN_DATOS` de la plantilla de ESLint cierra cuatro huecos por donde un dato del usuario entraba al mensaje de un error — Proyectos: en `eslint.config.js` reemplaza el bloque de `DATO_PERMITIDO` a `MENSAJE_SIN_DATOS` por el de la plantilla (`sk-bootstrap/assets/config/eslint.config.js`) y verifica que `pnpm lint` marca un `super('alta de ' + correo)` de prueba en una clase `*Error` (corrige lo que salga y borra la prueba).
+- [ ] fix(error-handling): las pruebas de `err-seguro` pasan con `strictTypeChecked` (flechas que devuelven `void` vía `Reflect.apply`, `JSON.parse` tipado) — Proyectos: si tienes `err-seguro.test.ts` o `err-seguro.bordes.test.ts`, recópialos de `sk-error-handling/assets/` y verifica que pasan con `pnpm vitest run` de esos dos archivos y con el lint con tipos.
 
 ## Desde xido-playbook v1.10.0 (2026-12-09)
 
