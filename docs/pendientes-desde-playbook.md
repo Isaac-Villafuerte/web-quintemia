@@ -13,6 +13,7 @@
 ## Desde xido-playbook v1.17.0 (2026-12-15)
 
 - [ ] feat(calidad): `check-marcadores-conflicto.sh` en el pre-commit y `check-journal-drizzle.mjs` en el lint (sk-bootstrap, sk-code-style) — Proyectos: copia los dos de `sk-bootstrap/assets/` (marcadores a `scripts/` y antes de prettier en `.githooks/pre-commit`; journal encadenado en `lint` si usas Drizzle); verifica con un commit de prueba con `<<<<<<<` (debe fallar) y `pnpm lint`.
+- [ ] feat(errores): cada 4xx va al log con `logger.warn({status, code, method, path, requestId, campos})`, solo nombres de campos, nunca valores (sk-error-handling) — Proyectos: aplícalo en `app.onError` y en el presentador de errores; verifica con una prueba que un 400 deja la línea sin valores.
 
 ## Desde xido-playbook v1.16.0 (2026-12-15)
 
