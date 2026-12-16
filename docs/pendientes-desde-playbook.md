@@ -10,6 +10,10 @@
 > el registro de qué versión del playbook sigue este proyecto.
 
 
+## Desde xido-playbook v1.17.0 (2026-12-15)
+
+- [ ] feat(calidad): `check-marcadores-conflicto.sh` en el pre-commit y `check-journal-drizzle.mjs` en el lint (sk-bootstrap, sk-code-style) — Proyectos: copia los dos de `sk-bootstrap/assets/` (marcadores a `scripts/` y antes de prettier en `.githooks/pre-commit`; journal encadenado en `lint` si usas Drizzle); verifica con un commit de prueba con `<<<<<<<` (debe fallar) y `pnpm lint`.
+
 ## Desde xido-playbook v1.16.0 (2026-12-15)
 
 - [ ] [SEGURIDAD] fix(seguridad): `app.onError` responde la `HTTPException` de `csrf()` (< 500) en vez de convertirla en 500 — Proyectos: si tu API es anterior a `createErrorHandler`, haz que `app.onError` devuelva `err.getResponse()` (o el envelope de problema) para toda `HTTPException`; verifica con un POST con `Origin` ajeno → 403, no 500.
