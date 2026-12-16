@@ -12,6 +12,7 @@
 
 ## Desde xido-playbook v1.16.0 (2026-12-15)
 
+- [ ] [SEGURIDAD] feat(lint): regla `SIN_SONDEO` (prohíbe `refetchInterval` — Proyectos: copia de `sk-bootstrap/assets/config/eslint.config.js` los bloques `SIN_SONDEO` y `MENSAJE_SIN_DATOS` a tu `eslint.config.js`; verifica con `pnpm lint` (si avisa de sondeo, anótalo como pendiente de tiempo real, no lo desactives).
 - [ ] [SEGURIDAD] feat(deployment): `deploy-lib.sh` exige `minimumReleaseAge` ≥ 4320 y `pnpm-lock.yaml` versionado (`politica_pnpm`), avisa si `packageManager` es pnpm < 10.16, y `llaves_respaldadas` — Proyectos: recopia `scripts/deploy-lib.sh` de `sk-deployment/assets/scripts/`; si tu `pnpm-workspace.yaml` no trae `minimumReleaseAge: 4320` y `minimumReleaseAgeStrict: true` o el lockfile no está en git, agrégalos (sk-code-style, dependencies.md); verifica con `deploy-staging.sh --dry-run` sin abortos.
 
 ## Desde xido-playbook v1.13.0 (2026-12-15)
