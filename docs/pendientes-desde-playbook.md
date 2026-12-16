@@ -10,6 +10,10 @@
 > el registro de qué versión del playbook sigue este proyecto.
 
 
+## Desde xido-playbook v1.16.0 (2026-12-15)
+
+- [ ] [SEGURIDAD] feat(deployment): `deploy-lib.sh` exige `minimumReleaseAge` ≥ 4320 y `pnpm-lock.yaml` versionado (`politica_pnpm`), avisa si `packageManager` es pnpm < 10.16, y `llaves_respaldadas` — Proyectos: recopia `scripts/deploy-lib.sh` de `sk-deployment/assets/scripts/`; si tu `pnpm-workspace.yaml` no trae `minimumReleaseAge: 4320` y `minimumReleaseAgeStrict: true` o el lockfile no está en git, agrégalos (sk-code-style, dependencies.md); verifica con `deploy-staging.sh --dry-run` sin abortos.
+
 ## Desde xido-playbook v1.13.0 (2026-12-15)
 
 - [ ] [SEGURIDAD] fix(eslint): la regla `MENSAJE_SIN_DATOS` de la plantilla de ESLint cierra cuatro huecos por donde un dato del usuario entraba al mensaje de un error — Proyectos: en `eslint.config.js` reemplaza el bloque de `DATO_PERMITIDO` a `MENSAJE_SIN_DATOS` por el de la plantilla (`sk-bootstrap/assets/config/eslint.config.js`) y verifica que `pnpm lint` marca un `super('alta de ' + correo)` de prueba en una clase `*Error` (corrige lo que salga y borra la prueba).
