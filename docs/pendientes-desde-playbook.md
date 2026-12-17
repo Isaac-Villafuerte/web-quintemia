@@ -14,6 +14,7 @@
 
 - [ ] [SEGURIDAD] socket.io en cPanel: quita del .htaccess del API (repo y servidor) cualquier RewriteRule [P] a ws:// o http:// local (PASSENGER_PORT vacío = proxy abierto a loopback) y despliega — sk-deployment references/websockets-passenger.md — verifica: grep -rn PASSENGER_PORT .htaccess* vacío; transports websocket+polling y tryAllTransports en el cliente
 - [ ] socket.io en cPanel — Proyectos: si el `.htaccess` del API (repo o servidor) trae un `[P]` a `ws://` o `http://` local, quítalo y despliega; `transports: ['websocket','polling']` en servidor y cliente y `tryAllTransports: true` en el cliente; verifica con `grep -rn "PASSENGER_PORT" .htaccess*` vacío.
+- [ ] Correo transaccional con la marca de CADA cliente — Proyectos: si tus correos salen con la marca de Xidotec, pásalos a la de tu cliente con `assets/email/layout.ts` de sk-deployment.
 
 ## Desde xido-playbook v1.21.1 (2026-12-16)
 
