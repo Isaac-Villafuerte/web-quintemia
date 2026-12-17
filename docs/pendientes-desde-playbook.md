@@ -10,6 +10,10 @@
 > el registro de qué versión del playbook sigue este proyecto.
 
 
+## Desde xido-playbook v1.23.2 (2026-12-17)
+
+- [ ] Correo de soporte de Xidotec — Proyectos: cambia `SUPPORT_EMAIL` (y cualquier texto con `soporte@xido.app`) a `xidotec@gmail.com`; verifica con `grep -rn "soporte@xido.app" .` vacío.
+
 ## Desde xido-playbook v1.22.0 (2026-12-17)
 
 - [ ] [SEGURIDAD] vite crítica GHSA-p4f5-76q4-ffq7 (dev server expuesto en red = ejecución remota): si pnpm-lock.yaml trae vite 7.0-7.3.7, 8.0-8.1.6, 8.2.0-8.2.4 u 8.3.0-8.3.6, sube a la corregida de su línea (8.3.8, 8.2.5, 8.1.7 o 7.3.8) con pnpm -F <app> add -D vite@<versión> en cada app que la declare — sk-code-style — verifica: grep -E '^  vite@' pnpm-lock.yaml sin versión vulnerable y pnpm audit --audit-level=high en 0 críticas
