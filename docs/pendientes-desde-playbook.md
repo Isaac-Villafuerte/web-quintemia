@@ -12,6 +12,7 @@
 
 ## Desde xido-playbook v1.22.0 (2026-12-17)
 
+- [ ] [SEGURIDAD] vite crítica GHSA-p4f5-76q4-ffq7 (dev server expuesto en red = ejecución remota): si pnpm-lock.yaml trae vite 7.0-7.3.7, 8.0-8.1.6, 8.2.0-8.2.4 u 8.3.0-8.3.6, sube a la corregida de su línea (8.3.8, 8.2.5, 8.1.7 o 7.3.8) con pnpm -F <app> add -D vite@<versión> en cada app que la declare — sk-code-style — verifica: grep -E '^  vite@' pnpm-lock.yaml sin versión vulnerable y pnpm audit --audit-level=high en 0 críticas
 - [ ] [SEGURIDAD] socket.io en cPanel: quita del .htaccess del API (repo y servidor) cualquier RewriteRule [P] a ws:// o http:// local (PASSENGER_PORT vacío = proxy abierto a loopback) y despliega — sk-deployment references/websockets-passenger.md — verifica: grep -rn PASSENGER_PORT .htaccess* vacío; transports websocket+polling y tryAllTransports en el cliente
 - [ ] socket.io en cPanel — Proyectos: si el `.htaccess` del API (repo o servidor) trae un `[P]` a `ws://` o `http://` local, quítalo y despliega; `transports: ['websocket','polling']` en servidor y cliente y `tryAllTransports: true` en el cliente; verifica con `grep -rn "PASSENGER_PORT" .htaccess*` vacío.
 - [ ] Correo transaccional con la marca de CADA cliente — Proyectos: si tus correos salen con la marca de Xidotec, pásalos a la de tu cliente con `assets/email/layout.ts` de sk-deployment.
