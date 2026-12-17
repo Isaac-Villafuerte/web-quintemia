@@ -10,6 +10,10 @@
 > el registro de qué versión del playbook sigue este proyecto.
 
 
+## Desde xido-playbook v1.22.0 (2026-12-17)
+
+- [ ] [SEGURIDAD] socket.io en cPanel: quita del .htaccess del API (repo y servidor) cualquier RewriteRule [P] a ws:// o http:// local (PASSENGER_PORT vacío = proxy abierto a loopback) y despliega — sk-deployment references/websockets-passenger.md — verifica: grep -rn PASSENGER_PORT .htaccess* vacío; transports websocket+polling y tryAllTransports en el cliente
+
 ## Desde xido-playbook v1.21.1 (2026-12-16)
 
 - [ ] Deploy — Proyectos: recopia `deploy-lib.sh` de `sk-deployment/assets/scripts/` y verifica con `--build-only`.
