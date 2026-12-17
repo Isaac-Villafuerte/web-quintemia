@@ -10,6 +10,10 @@
 > el registro de qué versión del playbook sigue este proyecto.
 
 
+## Desde xido-playbook v1.21.1 (2026-12-16)
+
+- [ ] Deploy — Proyectos: recopia `deploy-lib.sh` de `sk-deployment/assets/scripts/` y verifica con `--build-only`.
+
 ## Desde xido-playbook v1.17.0 (2026-12-15)
 
 - [ ] feat(calidad): `check-marcadores-conflicto.sh` en el pre-commit y `check-journal-drizzle.mjs` en el lint (sk-bootstrap, sk-code-style) — Proyectos: copia los dos de `sk-bootstrap/assets/` (marcadores a `scripts/` y antes de prettier en `.githooks/pre-commit`; journal encadenado en `lint` si usas Drizzle); verifica con un commit de prueba con `<<<<<<<` (debe fallar) y `pnpm lint`.
