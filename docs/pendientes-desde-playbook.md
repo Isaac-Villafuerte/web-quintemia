@@ -13,6 +13,7 @@
 ## Desde xido-playbook v1.21.1 (2026-12-16)
 
 - [ ] Deploy — Proyectos: recopia `deploy-lib.sh` de `sk-deployment/assets/scripts/` y verifica con `--build-only`.
+- [ ] Deploy — Proyectos: recopia `deploy-lib.sh` y `ensayo-migracion.sh` de `sk-deployment/assets/scripts/`.
 
 ## Desde xido-playbook v1.17.0 (2026-12-15)
 
