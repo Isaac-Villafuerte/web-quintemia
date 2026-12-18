@@ -10,6 +10,10 @@
 > el registro de qué versión del playbook sigue este proyecto.
 
 
+## Desde xido-playbook v1.23.3 (2026-12-17)
+
+- [ ] sk-ux — Proyectos: si usas Xido UI, `pnpm ui update` a v1.38.1 y usa `CORREO_SOPORTE_XIDOTEC` o deja `soporte.correo` sin poner en `ConfigApp`.
+
 ## Desde xido-playbook v1.23.2 (2026-12-17)
 
 - [ ] Correo de soporte de Xidotec — Proyectos: cambia `SUPPORT_EMAIL` (y cualquier texto con `soporte@xido.app`) a `xidotec@gmail.com`; verifica con `grep -rn "soporte@xido.app" .` vacío.
