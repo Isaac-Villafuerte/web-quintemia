@@ -13,6 +13,7 @@
 ## Desde xido-playbook v1.23.4 (2026-12-17)
 
 - [ ] `deploy-staging.sh` fija el commit UNA vez (tras comprobar que la rama local = origin) y etiqueta, construye y verifica ese mismo — Proyectos: recopia `deploy-staging.sh` de `sk-deployment/assets/scripts/` y verifica con `--build-only`.
+- [ ] CORRECCIÓN al punto de deploy-staging.sh: NO lo recopies si tu deploy-lib.sh no define BUILD_ONLY (falla «BUILD_ONLY: unbound variable»); aplica a mano sobre tu deploy-staging.sh: SHA=$(git rev-parse HEAD) tras el die de «no es igual a origin», y usa "$SHA" en pkg_version_at, git tag --points-at, git tag -a '$TAG' '$SHA' y deploy_tag — sk-deployment — verifica: bash -n y --build-only; deploy-lib.sh completo se recopia cuando el playbook avise que su huella está aprobada
 
 ## Desde xido-playbook v1.23.3 (2026-12-17)
 
