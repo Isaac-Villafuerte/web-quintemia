@@ -10,6 +10,10 @@
 > el registro de qué versión del playbook sigue este proyecto.
 
 
+## Desde xido-playbook v1.23.4 (2026-12-17)
+
+- [ ] `deploy-staging.sh` fija el commit UNA vez (tras comprobar que la rama local = origin) y etiqueta, construye y verifica ese mismo — Proyectos: recopia `deploy-staging.sh` de `sk-deployment/assets/scripts/` y verifica con `--build-only`.
+
 ## Desde xido-playbook v1.23.3 (2026-12-17)
 
 - [ ] sk-ux — Proyectos: si usas Xido UI, `pnpm ui update` a v1.38.1 y usa `CORREO_SOPORTE_XIDOTEC` o deja `soporte.correo` sin poner en `ConfigApp`.
