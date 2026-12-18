@@ -10,6 +10,10 @@
 > el registro de qué versión del playbook sigue este proyecto.
 
 
+## Desde xido-playbook v1.24.0 (2026-12-17)
+
+- [ ] Correo de soporte de Xidotec — Proyectos: `SUPPORT_EMAIL=soporte@xidotec.com` en `.env.example` y en los `.env` de staging y producción (con Xido UI, `CORREO_SOPORTE_XIDOTEC`); para apps nuevas, `DEV_ADMIN_EMAIL=soporte@xidotec.com`; verifica con `grep -rn "xidotec@gmail.com\|soporte@xido.app" .env* apps` sin restos de soporte.
+
 ## Desde xido-playbook v1.23.4 (2026-12-17)
 
 - [ ] `deploy-staging.sh` fija el commit UNA vez (tras comprobar que la rama local = origin) y etiqueta, construye y verifica ese mismo — Proyectos: recopia `deploy-staging.sh` de `sk-deployment/assets/scripts/` y verifica con `--build-only`.
