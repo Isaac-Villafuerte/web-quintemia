@@ -13,6 +13,7 @@
 ## Desde xido-playbook v1.25.0 (2026-12-19)
 
 - [ ] `ensayo-migracion.sh` lee al final (gana) `.env.ensayo` del TAG, en la raíz del proyecto o del API — Proyectos: aplica el cambio de `ensayo-migracion.sh` (`git -C <playbook> diff v1.24.4 v1.25.0 -- skills/sk-deployment/assets/scripts/ensayo-migracion.sh`), o recopia si tu deploy-lib es el de la huella vigente; si tu arranque exige un valor de producción, créalo en `.env.ensayo`.
+- [ ] `deploy-prod.sh` (`solo_docs` de `deploy-lib.sh`) — Proyectos: aplica a mano el cambio de `solo_docs` en `scripts/deploy-lib.sh` (`git -C <playbook> diff v1.24.4 v1.25.0 -- skills/sk-deployment/assets/scripts/deploy-lib.sh`); NO recopies deploy-lib mientras su huella siga pendiente.
 
 ## Desde xido-playbook v1.24.0 (2026-12-17)
 
