@@ -10,6 +10,10 @@
 > el registro de qué versión del playbook sigue este proyecto.
 
 
+## Desde xido-playbook v1.25.1 (2026-12-19)
+
+- [ ] `sk-security` (primer admin por default) — Proyectos: si en staging o producción el admin de Isaac es `xidotec@gmail.com`, en el próximo deploy invita a `soporte@xidotec.com` como admin con la invitación de un solo uso del proyecto (el enlace va a ese buzón) y anótalo en `CLAUDE.md`.
+
 ## Desde xido-playbook v1.25.0 (2026-12-19)
 
 - [ ] `ensayo-migracion.sh` lee al final (gana) `.env.ensayo` del TAG, en la raíz del proyecto o del API — Proyectos: aplica el cambio de `ensayo-migracion.sh` (`git -C <playbook> diff v1.24.4 v1.25.0 -- skills/sk-deployment/assets/scripts/ensayo-migracion.sh`), o recopia si tu deploy-lib es el de la huella vigente; si tu arranque exige un valor de producción, créalo en `.env.ensayo`.
