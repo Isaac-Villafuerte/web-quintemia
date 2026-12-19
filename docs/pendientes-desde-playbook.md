@@ -10,6 +10,10 @@
 > el registro de qué versión del playbook sigue este proyecto.
 
 
+## Desde xido-playbook v1.25.0 (2026-12-19)
+
+- [ ] `ensayo-migracion.sh` lee al final (gana) `.env.ensayo` del TAG, en la raíz del proyecto o del API — Proyectos: aplica el cambio de `ensayo-migracion.sh` (`git -C <playbook> diff v1.24.4 v1.25.0 -- skills/sk-deployment/assets/scripts/ensayo-migracion.sh`), o recopia si tu deploy-lib es el de la huella vigente; si tu arranque exige un valor de producción, créalo en `.env.ensayo`.
+
 ## Desde xido-playbook v1.24.0 (2026-12-17)
 
 - [ ] Correo de soporte de Xidotec — Proyectos: `SUPPORT_EMAIL=soporte@xidotec.com` en `.env.example` y en los `.env` de staging y producción (con Xido UI, `CORREO_SOPORTE_XIDOTEC`); para apps nuevas, `DEV_ADMIN_EMAIL=soporte@xidotec.com`; verifica con `grep -rn "xidotec@gmail.com\|soporte@xido.app" .env* apps` sin restos de soporte.
