@@ -10,6 +10,10 @@
 > el registro de qué versión del playbook sigue este proyecto.
 
 
+## Desde xido-playbook v1.26.1 (2026-12-20)
+
+- [ ] Lo legal nunca bloquea producción (decisión de Isaac) — Proyectos: si tienes un aviso con marcadores (`<mark>`, «pendiente») o un pendiente que lo marque como bloqueo de producción, llénalo con la plantilla y quítale el bloqueo.
+
 ## Desde xido-playbook v1.25.3 (2026-12-20)
 
 - [ ] `deploy-staging.sh --dry-run` ya ve la guarda de versión mínima de cliente — Proyectos: aplica a mano el cambio de `scripts/deploy-lib.sh` y `scripts/deploy-staging.sh` (`git -C <playbook> diff v1.25.2 v1.25.3 -- skills/sk-deployment/assets/scripts/deploy-lib.sh skills/sk-deployment/assets/scripts/deploy-staging.sh`); NO recopies deploy-lib mientras su huella siga pendiente.
