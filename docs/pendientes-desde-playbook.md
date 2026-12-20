@@ -10,6 +10,10 @@
 > el registro de qué versión del playbook sigue este proyecto.
 
 
+## Desde xido-playbook v1.25.3 (2026-12-20)
+
+- [ ] `deploy-staging.sh --dry-run` ya ve la guarda de versión mínima de cliente — Proyectos: aplica a mano el cambio de `scripts/deploy-lib.sh` y `scripts/deploy-staging.sh` (`git -C <playbook> diff v1.25.2 v1.25.3 -- skills/sk-deployment/assets/scripts/deploy-lib.sh skills/sk-deployment/assets/scripts/deploy-staging.sh`); NO recopies deploy-lib mientras su huella siga pendiente.
+
 ## Desde xido-playbook v1.25.1 (2026-12-19)
 
 - [ ] `sk-security` (primer admin por default) — Proyectos: si en staging o producción el admin de Isaac es `xidotec@gmail.com`, en el próximo deploy invita a `soporte@xidotec.com` como admin con la invitación de un solo uso del proyecto (el enlace va a ese buzón) y anótalo en `CLAUDE.md`.
