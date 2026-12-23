@@ -10,6 +10,10 @@
 > el registro de qué versión del playbook sigue este proyecto.
 
 
+## Desde xido-playbook v1.32.1 (2026-12-23)
+
+- [ ] [SEGURIDAD] CRÍTICO en desarrollo: vite permite ejecutar código en la Mac desde la red local si el dev server se abre con host: true o --host (GHSA-p4f5-76q4-ffq7) — sube vite a la versión con parche de tu línea: 8.3.7+, 8.2.5+, 8.1.7+, 7.3.8+ o 6.4.6+ (4.x y 5.x: a 6.4.6+); hasta entonces, corre el dev server solo con --host 127.0.0.1 — verifica: pnpm why vite sin versiones anteriores, tipos, pruebas y build
+
 ## Desde xido-playbook v1.26.1 (2026-12-20)
 
 - [ ] Lo legal nunca bloquea producción (decisión de Isaac) — Proyectos: si tienes un aviso con marcadores (`<mark>`, «pendiente») o un pendiente que lo marque como bloqueo de producción, llénalo con la plantilla y quítale el bloqueo.
